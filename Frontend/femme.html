@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ShoesLand Femme - 30 modèles de chaussures femme tendance et confortables.">
+    <title>ShoesLand - Collection Femme</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="css/femme.css">
+    <link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+
+    <header class="header" id="header">
+        <a href="about.html" class="logo"><i class="fa-solid fa-shoe-prints"></i>ShoesLand</a>
+        <nav class="navbar" id="navbar">
+            <a href="about.html">Home</a>
+            <a href="homme.html">Homme</a>
+            <a href="femme.html" class="active">Femme</a>
+            <a href="service.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="icons">
+            <div id="menu-btn" class="fas fa-bars"></div>
+            <div id="search-btn" class="fas fa-search"></div>
+            <a href="#" class="fas fa-shopping-cart cart-icon" id="cart-icon">
+                <span class="cart-count" id="cart-count">0</span>
+            </a>
+            <a href="#" class="fas fa-heart" id="wishlist-btn"></a>
+        </div>
+        <form action="" class="search-form" id="search-form">
+            <input type="search" id="search-box" placeholder="Rechercher...">
+            <label class="fas fa-search"></label>
+        </form>
+    </header>
+
+    <!-- hero -->
+    <section class="hero-femme reveal" id="home">
+        <div class="hero-content">
+            <span class="hero-tag"><i class="fas fa-venus"></i> Collection Femme 2025</span>
+            <h1>Style &amp; <span>Élégance</span><br>À Chaque Pas</h1>
+            <p>Découvrez nos 30 modèles de chaussures femme alliant design moderne et confort exceptionnel. Sport, casual, soirée : tout est là.</p>
+            <div class="hero-btns">
+                <a href="#products" class="btn-primary">Voir les 30 modèles</a>
+                <a href="contact.html" class="btn-outline">Nous contacter</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat"><span>30</span><p>Modèles</p></div>
+                <div class="stat"><span>50+</span><p>Marques</p></div>
+                <div class="stat"><span>4.9 ★</span><p>Avis clients</p></div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="image-circle"></div>
+            <img src="image/shoes/femme/1.png" alt="Chaussures Femme" id="main-femme-shoe" class="main-shoe">
+            <div class="shoe-thumbs">
+                <div class="thumb active" onclick="changeShoe(this,'image/shoes/femme/1.png')"><img src="image/shoes/femme/1.png" alt="1"></div>
+                <div class="thumb" onclick="changeShoe(this,'image/shoes/femme/2.png')"><img src="image/shoes/femme/2.png" alt="2"></div>
+                <div class="thumb" onclick="changeShoe(this,'image/shoes/femme/3.png')"><img src="image/shoes/femme/3.png" alt="3"></div>
+                <div class="thumb" onclick="changeShoe(this,'image/shoes/femme/4.png')"><img src="image/shoes/femme/4.png" alt="4"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- stats bar -->
+    <section class="stats-bar reveal">
+        <div class="stat-item"><i class="fas fa-shoe-prints"></i><span>30</span><p>Modèles disponibles</p></div>
+        <div class="stat-item"><i class="fas fa-truck"></i><span>Gratuite</span><p>Livraison dès 60€</p></div>
+        <div class="stat-item"><i class="fas fa-star"></i><span>4.9★</span><p>Avis clients</p></div>
+        <div class="stat-item"><i class="fas fa-undo"></i><span>30j</span><p>Retours gratuits</p></div>
+    </section>
+
+    <!-- produits — images 1 à 12 -->
+    <section class="products reveal" id="products">
+        <h1 class="heading"><span>collection</span> femme — 30 modèles</h1>
+
+        <div class="filter-tabs">
+            <button class="filter-btn active" onclick="filterProducts(this,'all')">Tous (12)</button>
+            <button class="filter-btn" onclick="filterProducts(this,'sport')">Sport</button>
+            <button class="filter-btn" onclick="filterProducts(this,'casual')">Casual</button>
+            <button class="filter-btn" onclick="filterProducts(this,'elegant')">Élégant</button>
+            <button class="filter-btn" onclick="filterProducts(this,'soiree')">Soirée</button>
+        </div>
+
+        <div class="box-container">
+
+            <div class="box" data-cat="sport">
+                <span class="label new-label">Nouveau</span>
+                <div class="image"><img src="image/shoes/femme/1.png" alt="Nike Sport Air"></div>
+                <div class="content">
+                    <h3>Nike Sport Air</h3>
+                    <div class="price">$75.00 <del>$100.00</del></div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(98)</span></div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-cart" onclick="addToCart(this,'Nike Sport Air',75)"><i class="fas fa-shopping-cart"></i> Ajouter</a>
+                        <a href="#" class="btn-wish"><i class="far fa-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box" data-cat="casual">
+                <div class="image"><img src="image/shoes/femme/2.png" alt="Adidas Casual"></div>
+                <div class="content">
+                    <h3>Adidas Casual</h3>
+                    <div class="price">$65.00</div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><span>(76)</span></div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-cart" onclick="addToCart(this,'Adidas Casual',65)"><i class="fas fa-shopping-cart"></i> Ajouter</a>
+                        <a href="#" class="btn-wish"><i class="far fa-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box" data-cat="elegant">
+                <span class="label sale-label">-25%</span>
+                <div class="image"><img src="image/shoes/femme/3.png" alt="Elle Chic Paris"></div>
+                <div class="content">
+                    <h3>Elle Chic Paris</h3>
+                    <div class="price">$90.00 <del>$120.00</del></div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(154)</span></div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-cart" onclick="addToCart(this,'Elle Chic Paris',90)"><i class="fas fa-shopping-cart"></i> Ajouter</a>
+                        <a href="#" class="btn-wish"><i class="far fa-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box" data-cat="casual">
+                <div class="image"><img src="image/shoes/femme/4.png" alt="Puma Style"></div>
+                <div class="content">
+                    <h3>Puma Style</h3>
+                    <div class="price">$58.00</div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><span>(43)</span></div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-cart" onclick="addToCart(this,'Puma Style',58)"><i class="fas fa-shopping-cart"></i> Ajouter</a>
+                        <a href="#" class="btn-wish"><i class="far fa-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box" data-cat="sport">
+                <span class="label new-label">Nouveau</span>
+                <div class="image"><img src="image/shoes/femme/5.png" alt="Run Fast Elite"></div>
+                <div class="content">
+                    <h3>Run Fast Elite</h3>
+                    <div class="price">$85.00</div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(87)</span></div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-cart" onclick="addToCart(this,'Run Fast Elite',85)"><i class="fas fa-shopping-cart"></i> Ajouter</a>
+                        <a href="#" class="btn-wish"><i class="far fa-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box" data-cat="elegant">
+                <span class="label sale-label">-30%</span>
+                <div class="image"><img src="image/shoes/femme/6.png" alt="Luxe Wedge"></div>
+                <div class="content">
+                    <h3>Luxe Wedge</h3>
+                    <div class="price">$105.00 <del>$150.00</del></div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><span>(62)</span></div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-cart" onclick="addToCart(this,'Luxe Wedge',105)"><i class="fas fa-shopping-cart"></i> Ajouter</a>
+                        <a href="#" class="btn-wish"><i class="far fa-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box" data-cat="elegant">
+                <div class="image"><img src="image/shoes/femme/7.png" alt="Ballerine Dorée"></div>
+                <div class="content">
+                    <h3>Ballerine Dorée</h3>
+                    <div class="price">$72.00</div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(89)</span></div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-cart" onclick="addToCart(this,'Ballerine Dorée',72)"><i class="fas fa-shopping-cart"></i> Ajouter</a>
+                        <a href="#" class="btn-wish"><i class="far fa-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box" data-cat="sport">
+                <span class="label sale-label">-15%</span>
+                <div class="image"><img src="image/shoes/femme/8.png" alt="Baskets Légères"></div>
+                <div class="content">
+                    <h3>Baskets Légères</h3>
+                    <div class="price">$68.00 <del>$80.00</del></div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><span>(55)</span></div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-cart" onclick="addToCart(this,'Baskets Légères',68)"><i class="fas fa-shopping-cart"></i> Ajouter</a>
+                        <a href="#" class="btn-wish"><i class="far fa-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box" data-cat="soiree">
+                <span class="label new-label">Nouveau</span>
+                <div class="image"><img src="image/shoes/femme/9.png" alt="Escarpins Mode"></div>
+                <div class="content">
+                    <h3>Escarpins Mode</h3>
+                    <div class="price">$95.00</div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(71)</span></div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-cart" onclick="addToCart(this,'Escarpins Mode',95)"><i class="fas fa-shopping-cart"></i> Ajouter</a>
+                        <a href="#" class="btn-wish"><i class="far fa-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box" data-cat="casual">
+                <div class="image"><img src="image/shoes/femme/10.png" alt="Sandales Bohème"></div>
+                <div class="content">
+                    <h3>Sandales Bohème</h3>
+                    <div class="price">$48.00</div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><span>(93)</span></div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-cart" onclick="addToCart(this,'Sandales Bohème',48)"><i class="fas fa-shopping-cart"></i> Ajouter</a>
+                        <a href="#" class="btn-wish"><i class="far fa-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box" data-cat="casual">
+                <span class="label sale-label">-20%</span>
+                <div class="image"><img src="image/shoes/femme/11.png" alt="Sneakers City"></div>
+                <div class="content">
+                    <h3>Sneakers City</h3>
+                    <div class="price">$62.00 <del>$78.00</del></div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><span>(107)</span></div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-cart" onclick="addToCart(this,'Sneakers City',62)"><i class="fas fa-shopping-cart"></i> Ajouter</a>
+                        <a href="#" class="btn-wish"><i class="far fa-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box" data-cat="soiree">
+                <div class="image"><img src="image/shoes/femme/12.png" alt="Talons Soirée"></div>
+                <div class="content">
+                    <h3>Talons Soirée</h3>
+                    <div class="price">$115.00</div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(34)</span></div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-cart" onclick="addToCart(this,'Talons Soirée',115)"><i class="fas fa-shopping-cart"></i> Ajouter</a>
+                        <a href="#" class="btn-wish"><i class="far fa-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- featured slider — images 13 à 30 -->
+    <section class="featured reveal" id="featured">
+        <h1 class="heading"><span>tendances</span> du moment — 18 modèles</h1>
+        <div class="swiper featured-slider">
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide slide"><span class="discount">-25%</span><div class="image"><img src="image/shoes/femme/13.png" alt="Boho Chic"></div><div class="content"><h3>Boho Chic</h3><div class="price">$65.00</div><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><a href="#" class="btn" onclick="addToCart(this,'Boho Chic',65)">ajouter</a></div></div>
+
+                <div class="swiper-slide slide"><span class="discount">-20%</span><div class="image"><img src="image/shoes/femme/14.png" alt="Street Style"></div><div class="content"><h3>Street Style</h3><div class="price">$72.00</div><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div><a href="#" class="btn" onclick="addToCart(this,'Street Style',72)">ajouter</a></div></div>
+
+                <div class="swiper-slide slide"><span class="discount">-15%</span><div class="image"><img src="image/shoes/femme/15.png" alt="Yoga Flow"></div><div class="content"><h3>Yoga Flow</h3><div class="price">$58.00</div><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><a href="#" class="btn" onclick="addToCart(this,'Yoga Flow',58)">ajouter</a></div></div>
+
+                <div class="swiper-slide slide"><span class="discount">-30%</span><div class="image"><img src="image/shoes/femme/16.png" alt="Dance Step"></div><div class="content"><h3>Dance Step</h3><div class="price">$80.00</div><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><a href="#" class="btn" onclick="addToCart(this,'Dance Step',80)">ajouter</a></div></div>
+
+                <div class="swiper-slide slide"><span class="discount">-20%</span><div class="image"><img src="image/shoes/femme/17.png" alt="Garden Party"></div><div class="content"><h3>Garden Party</h3><div class="price">$68.00</div><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div><a href="#" class="btn" onclick="addToCart(this,'Garden Party',68)">ajouter</a></div></div>
+
+                <div class="swiper-slide slide"><span class="discount">-25%</span><div class="image"><img src="image/shoes/femme/18.png" alt="Work Mode"></div><div class="content"><h3>Work Mode</h3><div class="price">$75.00</div><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><a href="#" class="btn" onclick="addToCart(this,'Work Mode',75)">ajouter</a></div></div>
+
+                <div class="swiper-slide slide"><span class="discount">-10%</span><div class="image"><img src="image/shoes/femme/19.png" alt="Festival Mood"></div><div class="content"><h3>Festival Mood</h3><div class="price">$52.00</div><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><a href="#" class="btn" onclick="addToCart(this,'Festival Mood',52)">ajouter</a></div></div>
+
+                <div class="swiper-slide slide"><span class="discount">-15%</span><div class="image"><img src="image/shoes/femme/20.png" alt="Weekend Look"></div><div class="content"><h3>Weekend Look</h3><div class="price">$62.00</div><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div><a href="#" class="btn" onclick="addToCart(this,'Weekend Look',62)">ajouter</a></div></div>
+
+                <div class="swiper-slide slide"><span class="discount">-20%</span><div class="image"><img src="image/shoes/femme/21.png" alt="Office Chic"></div><div class="content"><h3>Office Chic</h3><div class="price">$85.00</div><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><a href="#" class="btn" onclick="addToCart(this,'Office Chic',85)">ajouter</a></div></div>
+
+                <div class="swiper-slide slide"><span class="discount">-25%</span><div class="image"><img src="image/shoes/femme/22.png" alt="Beach Walk"></div><div class="content"><h3>Beach Walk</h3><div class="price">$45.00</div><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><a href="#" class="btn" onclick="addToCart(this,'Beach Walk',45)">ajouter</a></div></div>
+
+                <div class="swiper-slide slide"><span class="discount">-10%</span><div class="image"><img src="image/shoes/femme/23.png" alt="Evening Star"></div><div class="content"><h3>Evening Star</h3><div class="price">$90.00</div><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div><a href="#" class="btn" onclick="addToCart(this,'Evening Star',90)">ajouter</a></div></div>
+
+                <div class="swiper-slide slide"><span class="discount">-20%</span><div class="image"><img src="image/shoes/femme/24.png" alt="Sport Plus"></div><div class="content"><h3>Sport Plus</h3><div class="price">$70.00</div><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><a href="#" class="btn" onclick="addToCart(this,'Sport Plus',70)">ajouter</a></div></div>
+
+                <div class="swiper-slide slide"><span class="discount">-15%</span><div class="image"><img src="image/shoes/femme/25.png" alt="Comfort First"></div><div class="content"><h3>Comfort First</h3><div class="price">$55.00</div><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><a href="#" class="btn" onclick="addToCart(this,'Comfort First',55)">ajouter</a></div></div>
+
+                <div class="swiper-slide slide"><span class="discount">-20%</span><div class="image"><img src="image/shoes/femme/26.png" alt="Trend Setter"></div><div class="content"><h3>Trend Setter</h3><div class="price">$78.00</div><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div><a href="#" class="btn" onclick="addToCart(this,'Trend Setter',78)">ajouter</a></div></div>
+
+                <div class="swiper-slide slide"><span class="discount">-25%</span><div class="image"><img src="image/shoes/femme/27.png" alt="Mule Chic"></div><div class="content"><h3>Mule Chic</h3><div class="price">$60.00</div><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><a href="#" class="btn" onclick="addToCart(this,'Mule Chic',60)">ajouter</a></div></div>
+
+                <div class="swiper-slide slide"><span class="discount">-30%</span><div class="image"><img src="image/shoes/femme/28.png" alt="City Runner"></div><div class="content"><h3>City Runner</h3><div class="price">$82.00</div><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><a href="#" class="btn" onclick="addToCart(this,'City Runner',82)">ajouter</a></div></div>
+
+                <div class="swiper-slide slide"><span class="discount">-20%</span><div class="image"><img src="image/shoes/femme/29.png" alt="Luxe Flat"></div><div class="content"><h3>Luxe Flat</h3><div class="price">$95.00</div><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div><a href="#" class="btn" onclick="addToCart(this,'Luxe Flat',95)">ajouter</a></div></div>
+
+                <div class="swiper-slide slide"><span class="discount">-15%</span><div class="image"><img src="image/shoes/femme/30.png" alt="Summer Queen"></div><div class="content"><h3>Summer Queen</h3><div class="price">$68.00</div><div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><a href="#" class="btn" onclick="addToCart(this,'Summer Queen',68)">ajouter</a></div></div>
+
+            </div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="footer reveal">
+        <div class="footer-container">
+            <div class="footer-col">
+                <a href="about.html" class="logo"><i class="fa-solid fa-shoe-prints"></i>ShoesLand</a>
+                <p>Votre destination mode pour des chaussures tendance, confortables et accessibles.</p>
+                <div class="socials">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Liens rapides</h3>
+                <ul>
+                    <li><a href="about.html"><i class="fas fa-chevron-right"></i> Accueil</a></li>
+                    <li><a href="homme.html"><i class="fas fa-chevron-right"></i> Homme</a></li>
+                    <li><a href="femme.html"><i class="fas fa-chevron-right"></i> Femme</a></li>
+                    <li><a href="service.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+                    <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <ul class="contact-info">
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Rue du Commerce, Paris</li>
+                    <li><i class="fas fa-phone"></i> +33 1 23 45 67 89</li>
+                    <li><i class="fas fa-envelope"></i> info@shoesland.fr</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2025 ShoesLand. Tous droits réservés.</p></div>
+    </footer>
+
+    <div class="toast" id="toast"><i class="fas fa-check-circle"></i><span id="toast-message">Produit ajouté!</span></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="javascript/shop.js"></script>
+    <script src="javascript/femme.js"></script>
+</body>
+</html>

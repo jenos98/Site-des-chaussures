@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ShoesLand Homme - 30 modèles de chaussures homme tendance et confortables.">
+    <title>ShoesLand - Collection Homme</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="css/homme.css">
+    <link rel="stylesheet" href="css/shop.css">
+</head>
+
+<body>
+
+    <header class="header" id="header">
+        <a href="about.html" class="logo"><i class="fa-solid fa-shoe-prints"></i>ShoesLand</a>
+        <nav class="navbar" id="navbar">
+            <a href="about.html">Home</a>
+            <a href="homme.html" class="active">Homme</a>
+            <a href="femme.html">Femme</a>
+            <a href="service.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="icons">
+            <div id="menu-btn" class="fas fa-bars"></div>
+            <div id="search-btn" class="fas fa-search"></div>
+            <a href="#" class="fas fa-shopping-cart cart-icon" id="cart-icon">
+                <span class="cart-count" id="cart-count">0</span>
+            </a>
+            <a href="#" class="fas fa-heart" id="wishlist-btn"></a>
+        </div>
+        <form action="" class="search-form" id="search-form">
+            <input type="search" id="search-box" placeholder="Rechercher...">(
+            <label class="fas fa-search"></label>
+        </form>
+    </header>
+
+    <!-- hero -->
+    <section class="hero-homme reveal" id="home">
+        <div class="hero-content">
+            <span class="hero-tag"><i class="fas fa-mars"></i> Collection Homme 2025</span>
+            <h1>HIGH QUALITY<br><span>SHOES</span></h1>
+            <p>Des chaussures homme alliant style, confort et qualité. Modèles tendance pour le quotidien, le sport ou
+                les occasions spéciales.</p>
+            <ul class="hero-features">
+                <li><i class="fas fa-check-circle"></i> Confort durable</li>
+                <li><i class="fas fa-check-circle"></i> Design moderne</li>
+                <li><i class="fas fa-check-circle"></i> Prix abordables</li>
+                <li><i class="fas fa-check-circle"></i> Livraison rapide</li>
+            </ul>
+            <div class="hero-btns">
+                <a href="#products" class="btn-primary">Voir les 30 modèles</a>
+                <a href="contact.html" class="btn-outline">Nous contacter</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="image-glow"></div>
+            <img src="image/shoes/homme/1.png" alt="Chaussures Homme" id="main-homme-shoe" class="main-shoe">
+            <div class="shoe-thumbs">
+                <div class="thumb active" onclick="changeShoe(this,'image/shoes/homme/1.png')"><img
+                        src="image/shoes/homme/1.png" alt="1"></div>
+                <div class="thumb" onclick="changeShoe(this,'image/shoes/homme/2.png')"><img
+                        src="image/shoes/homme/2.png" alt="2"></div>
+                <div class="thumb" onclick="changeShoe(this,'image/shoes/homme/3.png')"><img
+                        src="image/shoes/homme/3.png" alt="3"></div>
+                <div class="thumb" onclick="changeShoe(this,'image/shoes/homme/4.png')"><img
+                        src="image/shoes/homme/4.png" alt="4"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- stats bar -->
+    <section class="stats-bar reveal">
+        <div class="stat-item"><i class="fas fa-shoe-prints"></i><span>30</span>
+            <p>Modèles disponibles</p>
+        </div>
+        <div class="stat-item"><i class="fas fa-truck"></i><span>Gratuite</span>
+            <p>Livraison dès 60€</p>
+        </div>
+        <div class="stat-item"><i class="fas fa-star"></i><span>4.8★</span>
+            <p>Avis clients</p>
+        </div>
+        <div class="stat-item"><i class="fas fa-undo"></i><span>30j</span>
+            <p>Retours gratuits</p>
+        </div>
+    </section>
+
+    <!-- produits section - 12 produits (images 1-12) -->
+    <section class="products reveal" id="products">
+        <h1 class="heading"><span>collection</span> homme — 30 modèles</h1>
+
+        <div class="filter-tabs">
+            <button class="filter-btn active" onclick="filterProducts(this,'all')">Tous (12)</button>
+            <button class="filter-btn" onclick="filterProducts(this,'sport')">Sport</button>
+            <button class="filter-btn" onclick="filterProducts(this,'casual')">Casual</button>
+            <button class="filter-btn" onclick="filterProducts(this,'running')">Running</button>
+            <button class="filter-btn" onclick="filterProducts(this,'travail')">Travail</button>
+        </div>
+
+        <div class="box-container">
+
+            <div class="box" data-cat="sport">
+                <span class="label new-label">Nouveau</span>
+                <div class="image"><img src="image/shoes/homme/1.png" alt="Nike Air Force 1"></div>
+                <div class="content">
+                    <h3>Nike Air Force 1</h3>
+                    <div class="price">$95.00 <del>$130.00</del></div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><span>(142)</span></div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-cart" onclick="addToCart(this,'Nike Air Force 1',95)"><i
+                                class="fas fa-shopping-cart"></i> Ajouter</a>
+                        <a href="#" class="btn-wish"><i class="far fa-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box" data-cat="casual">
+                <span class="label sale-label">-25%</span>
+                <div class="image"><img src="image/shoes/homme/2.png" alt="Adidas Stan Smith"></div>
+                <div class="content">
+                    <h3>Adidas Stan Smith</h3>
+                    <div class="price">$75.00 <del>$100.00</del></div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star-half-alt"></i><span>(98)</span></div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-cart" onclick="addToCart(this,'Adidas Stan Smith',75)"><i
+                                class="fas fa-shopping-cart"></i> Ajouter</a>
+                        <a href="#" class="btn-wish"><i class="far fa-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box" data-cat="travail">
+                <div class="image"><img src="image/shoes/homme/3.png" alt="Timberland Pro"></div>
+                <div class="content">
+                    <h3>Timberland Pro</h3>
+                    <div class="price">$110.00</div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><span>(87)</span></div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-cart" onclick="addToCart(this,'Timberland Pro',110)"><i
+                                class="fas fa-shopping-cart"></i> Ajouter</a>
+                        <a href="#" class="btn-wish"><i class="far fa-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box" data-cat="casual">
+                <span class="label new-label">Nouveau</span>
+                <div class="image"><img src="image/shoes/homme/4.png" alt="Vans Old Skool"></div>
+                <div class="content">
+                    <h3>Vans Old Skool</h3>
+                    <div class="price">$65.00</div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="far fa-star"></i><span>(74)</span></div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-cart" onclick="addToCart(this,'Vans Old Skool',65)"><i
+                                class="fas fa-shopping-cart"></i> Ajouter</a>
+                        <a href="#" class="btn-wish"><i class="far fa-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box" data-cat="sport">
+                <div class="image"><img src="image/shoes/homme/5.png" alt="Puma RS-X Speed"></div>
+                <div class="content">
+                    <h3>Puma RS-X Speed</h3>
+                    <div class="price">$80.00</div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><span>(63)</span></div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-cart" onclick="addToCart(this,'Puma RS-X Speed',80)"><i
+                                class="fas fa-shopping-cart"></i> Ajouter</a>
+                        <a href="#" class="btn-wish"><i class="far fa-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box" data-cat="travail">
+                <span class="label sale-label">-20%</span>
+                <div class="image"><img src="image/shoes/homme/6.png" alt="Ecco Oxford"></div>
+                <div class="content">
+                    <h3>Ecco Oxford</h3>
+                    <div class="price">$88.00 <del>$110.00</del></div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star-half-alt"></i><span>(52)</span></div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-cart" onclick="addToCart(this,'Ecco Oxford',88)"><i
+                                class="fas fa-shopping-cart"></i> Ajouter</a>
+                        <a href="#" class="btn-wish"><i class="far fa-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box" data-cat="running">
+                <span class="label new-label">Nouveau</span>
+                <div class="image"><img src="image/shoes/homme/7.png" alt="New Balance 574"></div>
+                <div class="content">
+                    <h3>New Balance 574</h3>
+                    <div class="price">$70.00</div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><span>(91)</span></div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-cart" onclick="addToCart(this,'New Balance 574',70)"><i
+                                class="fas fa-shopping-cart"></i> Ajouter</a>
+                        <a href="#" class="btn-wish"><i class="far fa-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box" data-cat="casual">
+                <div class="image"><img src="image/shoes/homme/8.png" alt="Converse All Star"></div>
+                <div class="content">
+                    <h3>Converse All Star</h3>
+                    <div class="price">$55.00</div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="far fa-star"></i><span>(118)</span></div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-cart" onclick="addToCart(this,'Converse All Star',55)"><i
+                                class="fas fa-shopping-cart"></i> Ajouter</a>
+                        <a href="#" class="btn-wish"><i class="far fa-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box" data-cat="casual">
+                <span class="label sale-label">-15%</span>
+                <div class="image"><img src="image/shoes/homme/9.png" alt="Reebok Club C"></div>
+                <div class="content">
+                    <h3>Reebok Club C</h3>
+                    <div class="price">$72.00 <del>$85.00</del></div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star-half-alt"></i><span>(67)</span></div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-cart" onclick="addToCart(this,'Reebok Club C',72)"><i
+                                class="fas fa-shopping-cart"></i> Ajouter</a>
+                        <a href="#" class="btn-wish"><i class="far fa-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box" data-cat="sport">
+                <span class="label new-label">Nouveau</span>
+                <div class="image"><img src="image/shoes/homme/10.png" alt="Jordan Air 1"></div>
+                <div class="content">
+                    <h3>Jordan Air 1</h3>
+                    <div class="price">$120.00</div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><span>(203)</span></div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-cart" onclick="addToCart(this,'Jordan Air 1',120)"><i
+                                class="fas fa-shopping-cart"></i> Ajouter</a>
+                        <a href="#" class="btn-wish"><i class="far fa-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box" data-cat="running">
+                <div class="image"><img src="image/shoes/homme/11.png" alt="Asics Gel Nimbus"></div>
+                <div class="content">
+                    <h3>Asics Gel Nimbus</h3>
+                    <div class="price">$90.00</div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><span>(74)</span></div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-cart" onclick="addToCart(this,'Asics Gel Nimbus',90)"><i
+                                class="fas fa-shopping-cart"></i> Ajouter</a>
+                        <a href="#" class="btn-wish"><i class="far fa-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box" data-cat="casual">
+                <span class="label sale-label">-10%</span>
+                <div class="image"><img src="image/shoes/homme/12.png" alt="Skechers D'Lites"></div>
+                <div class="content">
+                    <h3>Skechers D'Lites</h3>
+                    <div class="price">$60.00 <del>$67.00</del></div>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="far fa-star"></i><span>(43)</span></div>
+                    <div class="product-actions">
+                        <a href="#" class="btn btn-cart" onclick="addToCart(this,'Skechers D\'Lites',60)"><i
+                                class="fas fa-shopping-cart"></i> Ajouter</a>
+                        <a href="#" class="btn-wish"><i class="far fa-heart"></i></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- featured slider — images 13 à 30 -->
+    <section class="featured reveal" id="featured">
+        <h1 class="heading"><span>tendances</span> du moment — 18 modèles</h1>
+        <div class="swiper featured-slider">
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide slide">
+                    <span class="discount">-25%</span>
+                    <div class="image"><img src="image/shoes/homme/13.png" alt="Nike React Infinity"></div>
+                    <div class="content">
+                        <h3>Nike React Infinity</h3>
+                        <div class="price">$85.00</div>
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><a
+                            href="#" class="btn" onclick="addToCart(this,'Nike React Infinity',85)">ajouter</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <span class="discount">-20%</span>
+                    <div class="image"><img src="image/shoes/homme/14.png" alt="Adidas ZX 8000"></div>
+                    <div class="content">
+                        <h3>Adidas ZX 8000</h3>
+                        <div class="price">$95.00</div>
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div><a href="#" class="btn" onclick="addToCart(this,'Adidas ZX 8000',95)">ajouter</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <span class="discount">-30%</span>
+                    <div class="image"><img src="image/shoes/homme/15.png" alt="Puma Future Rider"></div>
+                    <div class="content">
+                        <h3>Puma Future Rider</h3>
+                        <div class="price">$60.00</div>
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><a
+                            href="#" class="btn" onclick="addToCart(this,'Puma Future Rider',60)">ajouter</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <span class="discount">-15%</span>
+                    <div class="image"><img src="image/shoes/homme/16.png" alt="Under Armour HOVR"></div>
+                    <div class="content">
+                        <h3>Under Armour HOVR</h3>
+                        <div class="price">$100.00</div>
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><a
+                            href="#" class="btn" onclick="addToCart(this,'Under Armour HOVR',100)">ajouter</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <span class="discount">-20%</span>
+                    <div class="image"><img src="image/shoes/homme/17.png" alt="Salomon Speedcross"></div>
+                    <div class="content">
+                        <h3>Salomon Speedcross</h3>
+                        <div class="price">$110.00</div>
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div><a href="#" class="btn" onclick="addToCart(this,'Salomon Speedcross',110)">ajouter</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <span class="discount">-25%</span>
+                    <div class="image"><img src="image/shoes/homme/18.png" alt="Merrell Moab 3"></div>
+                    <div class="content">
+                        <h3>Merrell Moab 3</h3>
+                        <div class="price">$95.00</div>
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><a
+                            href="#" class="btn" onclick="addToCart(this,'Merrell Moab 3',95)">ajouter</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <span class="discount">-15%</span>
+                    <div class="image"><img src="image/shoes/homme/19.png" alt="Brooks Ghost 15"></div>
+                    <div class="content">
+                        <h3>Brooks Ghost 15</h3>
+                        <div class="price">$115.00</div>
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><a
+                            href="#" class="btn" onclick="addToCart(this,'Brooks Ghost 15',115)">ajouter</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <span class="discount">-20%</span>
+                    <div class="image"><img src="image/shoes/homme/20.png" alt="Hoka Clifton 8"></div>
+                    <div class="content">
+                        <h3>Hoka Clifton 8</h3>
+                        <div class="price">$130.00</div>
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div><a href="#" class="btn" onclick="addToCart(this,'Hoka Clifton 8',130)">ajouter</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <span class="discount">-10%</span>
+                    <div class="image"><img src="image/shoes/homme/21.png" alt="On Cloudstratus"></div>
+                    <div class="content">
+                        <h3>On Cloudstratus</h3>
+                        <div class="price">$145.00</div>
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><a
+                            href="#" class="btn" onclick="addToCart(this,'On Cloudstratus',145)">ajouter</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <span class="discount">-25%</span>
+                    <div class="image"><img src="image/shoes/homme/22.png" alt="Mizuno Wave Rider"></div>
+                    <div class="content">
+                        <h3>Mizuno Wave Rider</h3>
+                        <div class="price">$120.00</div>
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><a
+                            href="#" class="btn" onclick="addToCart(this,'Mizuno Wave Rider',120)">ajouter</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <span class="discount">-20%</span>
+                    <div class="image"><img src="image/shoes/homme/23.png" alt="Saucony Kinvara"></div>
+                    <div class="content">
+                        <h3>Saucony Kinvara</h3>
+                        <div class="price">$95.00</div>
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div><a href="#" class="btn" onclick="addToCart(this,'Saucony Kinvara',95)">ajouter</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <span class="discount">-15%</span>
+                    <div class="image"><img src="image/shoes/homme/24.png" alt="New Balance 1080"></div>
+                    <div class="content">
+                        <h3>New Balance 1080</h3>
+                        <div class="price">$110.00</div>
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><a
+                            href="#" class="btn" onclick="addToCart(this,'New Balance 1080',110)">ajouter</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <span class="discount">-20%</span>
+                    <div class="image"><img src="image/shoes/homme/25.png" alt="Nike Pegasus 40"></div>
+                    <div class="content">
+                        <h3>Nike Pegasus 40</h3>
+                        <div class="price">$115.00</div>
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><a
+                            href="#" class="btn" onclick="addToCart(this,'Nike Pegasus 40',115)">ajouter</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <span class="discount">-10%</span>
+                    <div class="image"><img src="image/shoes/homme/26.png" alt="Adidas Ultraboost 23"></div>
+                    <div class="content">
+                        <h3>Adidas Ultraboost 23</h3>
+                        <div class="price">$140.00</div>
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div><a href="#" class="btn" onclick="addToCart(this,'Adidas Ultraboost 23',140)">ajouter</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <span class="discount">-20%</span>
+                    <div class="image"><img src="image/shoes/homme/27.png" alt="Reebok Nano X3"></div>
+                    <div class="content">
+                        <h3>Reebok Nano X3</h3>
+                        <div class="price">$130.00</div>
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><a
+                            href="#" class="btn" onclick="addToCart(this,'Reebok Nano X3',130)">ajouter</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <span class="discount">-15%</span>
+                    <div class="image"><img src="image/shoes/homme/28.png" alt="Puma Deviate Nitro"></div>
+                    <div class="content">
+                        <h3>Puma Deviate Nitro</h3>
+                        <div class="price">$120.00</div>
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><a
+                            href="#" class="btn" onclick="addToCart(this,'Puma Deviate Nitro',120)">ajouter</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <span class="discount">-10%</span>
+                    <div class="image"><img src="image/shoes/homme/29.png" alt="Asics Kayano 30"></div>
+                    <div class="content">
+                        <h3>Asics Kayano 30</h3>
+                        <div class="price">$140.00</div>
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                        </div><a href="#" class="btn" onclick="addToCart(this,'Asics Kayano 30',140)">ajouter</a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <span class="discount">-25%</span>
+                    <div class="image"><img src="image/shoes/homme/30.png" alt="Brooks Adrenaline GTS"></div>
+                    <div class="content">
+                        <h3>Brooks Adrenaline GTS</h3>
+                        <div class="price">$125.00</div>
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div><a
+                            href="#" class="btn" onclick="addToCart(this,'Brooks Adrenaline GTS',125)">ajouter</a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="footer reveal">
+        <div class="footer-container">
+            <div class="footer-col">
+                <a href="about.html" class="logo"><i class="fa-solid fa-shoe-prints"></i>ShoesLand</a>
+                <p>Votre destination mode pour des chaussures tendance, confortables et accessibles.</p>
+                <div class="socials">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Liens rapides</h3>
+                <ul>
+                    <li><a href="about.html"><i class="fas fa-chevron-right"></i> Accueil</a></li>
+                    <li><a href="homme.html"><i class="fas fa-chevron-right"></i> Homme</a></li>
+                    <li><a href="femme.html"><i class="fas fa-chevron-right"></i> Femme</a></li>
+                    <li><a href="service.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+                    <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <ul class="contact-info">
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Rue du Commerce, Paris</li>
+                    <li><i class="fas fa-phone"></i> +33 1 23 45 67 89</li>
+                    <li><i class="fas fa-envelope"></i> info@shoesland.fr</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 ShoesLand. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast"><i class="fas fa-check-circle"></i><span id="toast-message">Produit ajouté!</span>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="javascript/shop.js"></script>
+    <script src="javascript/homme.js"></script>
+</body>
+
+</html>

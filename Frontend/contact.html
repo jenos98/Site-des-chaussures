@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ShoesLand Contact - Contactez notre équipe pour toute question ou commande.">
+    <title>ShoesLand - Contactez-nous</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+
+    <!-- header -->
+    <header class="header" id="header">
+        <a href="about.html" class="logo"><i class="fa-solid fa-shoe-prints"></i>ShoesLand</a>
+        <nav class="navbar" id="navbar">
+            <a href="about.html">Home</a>
+            <a href="homme.html">Homme</a>
+            <a href="femme.html">Femme</a>
+            <a href="service.html">Services</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+        <div class="icons">
+            <div id="menu-btn" class="fas fa-bars"></div>
+            <a href="#" class="fas fa-shopping-cart cart-icon" id="cart-icon">
+                <span class="cart-count" id="cart-count">0</span>
+            </a>
+            <a href="#" class="fas fa-heart" id="wishlist-btn"></a>
+        </div>
+    </header>
+
+    <!-- page hero -->
+    <section class="page-hero reveal">
+        <div class="page-hero-content">
+            <h1>Contactez <span>-Nous</span></h1>
+            <p>Notre équipe est disponible pour répondre à toutes vos questions</p>
+            <nav class="breadcrumb" aria-label="fil d'ariane">
+                <a href="about.html">Accueil</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>Contact</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- contact section -->
+    <section class="contact-section reveal">
+        <div class="contact-wrapper">
+
+            <!-- info cards -->
+            <div class="contact-info-side">
+                <h2>Parlons-nous <i class="fas fa-comments"></i></h2>
+                <p>Vous avez une question, une réclamation ou besoin de conseils ? Notre équipe est là pour vous aider du lundi au samedi.</p>
+
+                <div class="info-cards">
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Adresse</h4>
+                            <p>123 Rue du Commerce<br>75015 Paris, France</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <p>+33 1 23 45 67 89<br>Lun - Sam : 9h - 19h</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@shoesland.fr<br>support@shoesland.fr</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <h4>Horaires</h4>
+                            <p>Lun - Ven : 9h - 19h<br>Sam : 9h - 17h</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="social-section">
+                    <h4>Suivez-nous</h4>
+                    <div class="socials">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- form -->
+            <div class="contact-form-side">
+                <h2>Envoyez-nous un message</h2>
+                <p>Remplissez le formulaire ci-dessous et nous vous répondrons sous 24 heures.</p>
+
+                <form class="contact-form" id="contact-form" onsubmit="sendMessage(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="first-name">Prénom <span>*</span></label>
+                            <input type="text" id="first-name" placeholder="Votre prénom" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="last-name">Nom <span>*</span></label>
+                            <input type="text" id="last-name" placeholder="Votre nom" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email <span>*</span></label>
+                        <input type="email" id="email" placeholder="votre@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Téléphone</label>
+                        <input type="tel" id="phone" placeholder="+33 6 00 00 00 00">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Sujet <span>*</span></label>
+                        <select id="subject" required>
+                            <option value="" disabled selected>Choisissez un sujet</option>
+                            <option value="commande">Question sur une commande</option>
+                            <option value="retour">Retour / Échange</option>
+                            <option value="livraison">Problème de livraison</option>
+                            <option value="produit">Information produit</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message <span>*</span></label>
+                        <textarea id="message" placeholder="Écrivez votre message ici..." rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="send-btn" id="send-btn">
+                        <span>Envoyer le message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+
+                <!-- success message -->
+                <div class="success-msg" id="success-msg">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Message envoyé !</h3>
+                    <p>Merci pour votre message. Nous vous répondrons dans les 24 heures.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- map section -->
+    <section class="map-section reveal">
+        <h2 class="heading"><span>trouvez</span>-nous</h2>
+        <div class="map-container">
+            <!-- Placeholder carte avec style -->
+            <div class="map-placeholder">
+                <i class="fas fa-map-marked-alt"></i>
+                <p>123 Rue du Commerce, 75015 Paris</p>
+                <a href="https://maps.google.com/?q=Paris+France" target="_blank" rel="noopener" class="map-btn">
+                    <i class="fab fa-google"></i> Ouvrir dans Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="footer reveal">
+        <div class="footer-container">
+            <div class="footer-col">
+                <a href="about.html" class="logo"><i class="fa-solid fa-shoe-prints"></i>ShoesLand</a>
+                <p>Votre destination mode pour des chaussures tendance, confortables et accessibles.</p>
+                <div class="socials">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Liens rapides</h3>
+                <ul>
+                    <li><a href="about.html"><i class="fas fa-chevron-right"></i> Accueil</a></li>
+                    <li><a href="homme.html"><i class="fas fa-chevron-right"></i> Homme</a></li>
+                    <li><a href="femme.html"><i class="fas fa-chevron-right"></i> Femme</a></li>
+                    <li><a href="service.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <ul class="contact-info">
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Rue du Commerce, Paris</li>
+                    <li><i class="fas fa-phone"></i> +33 1 23 45 67 89</li>
+                    <li><i class="fas fa-envelope"></i> info@shoesland.fr</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 ShoesLand. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="javascript/shop.js"></script>
+    <script src="javascript/contact.js"></script>
+</body>
+</html>
